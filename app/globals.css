@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #FBF6EE;
+  color: #3a2a1d;
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-full bg-chocolate text-cream px-6 py-3 font-medium transition hover:bg-[#5a371f] shadow-soft;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center rounded-full border border-chocolate text-chocolate px-6 py-3 font-medium transition hover:bg-chocolate hover:text-cream;
+  }
+  .section-title {
+    @apply font-serif text-3xl sm:text-4xl text-chocolate;
+  }
+}
